@@ -3,3 +3,14 @@ data/
 
 .ipynb_checkpoints/
 __pycache__/
+
+# Application runtime artifacts (not committed)
+# Trained model checkpoint + metadata and the frozen uncertainty policy.
+app/artifacts/
+# Dataset images/masks served by the Streamlit app.
+app/substation-semantic-dataset/
+# Local SQLite stores created at runtime (accounts, reviews, event log).
+*.sqlite3
+
+# Downloaded archives
+*.zip

@@ -1,0 +1,25 @@
+# Intelligent Substation Inspection - agentic inspection application
+# Python 3.10+ recommended.
+
+# Deep learning / segmentation
+torch>=2.0
+torchvision>=0.15
+segmentation-models-pytorch>=0.4.0
+
+# Image & array processing
+numpy>=1.24
+opencv-python>=4.8
+Pillow>=10.0
+
+# Agentic orchestration
+langgraph>=0.2
+
+# Selective LLM explanation (Google Gemini)
+google-genai>=0.3
+
+# Web application & data
+streamlit>=1.36
+pandas>=2.0
+
+# Authentication (Argon2 password hashing)
+argon2-cffi>=23.1
