@@ -17,4 +17,5 @@ app/substation-semantic-dataset/
 
 # Presentations
 presentation/*
+presentation/video/*
 temp/*
